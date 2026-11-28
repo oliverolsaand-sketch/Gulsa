@@ -212,9 +212,9 @@ body.is-ready { overflow: visible; }
 .sheet-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* three shapes, because the real work comes in three shapes */
-.sheet-item.is-wide   { width: clamp(132px, 15vw, 210px); aspect-ratio: 16 / 9; }
-.sheet-item.is-square { width: clamp(96px, 10vw, 136px);  aspect-ratio: 1 / 1; }
-.sheet-item.is-banner { width: clamp(190px, 22vw, 300px); aspect-ratio: 1920 / 333; }
+.sheet-item.is-wide   { width: clamp(185px, 21vw, 294px); aspect-ratio: 16 / 9; }
+.sheet-item.is-square { width: clamp(134px, 14vw, 190px);  aspect-ratio: 1 / 1; }
+.sheet-item.is-banner { width: clamp(266px, 30.8vw, 420px); aspect-ratio: 1920 / 333; }
 
 /* reduced motion: no trail at all, just a calm grid of the set */
 .sheet-section.is-static { height: auto; }

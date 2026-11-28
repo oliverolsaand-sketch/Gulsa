@@ -63,7 +63,7 @@ var SHEET_SHAPE = ["wide", "wide", "wide", "square", "wide", "wide", "banner", "
   // yanked out from under itself to be reused for the next drop.
   var POOL = 30;
   var LIFE = 1500;   // ms fully visible before it starts burning off
-  var STEP = 92;     // px of pointer travel between drops
+  var STEP = 129;    // px of pointer travel between drops
 
   var pool = [];
   for (var i = 0; i < POOL; i++) {
