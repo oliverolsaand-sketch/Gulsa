@@ -5,18 +5,21 @@
 var SHEET_SRC = [
   'assets/feed/block-clash-turnaj-live-nahledak.jpg',
   'assets/feed/vyhral-som-minecraft-civilization-event.jpg',
+  'assets/feed/new-thumb-1.jpg',
   'assets/feed/drolgo-pfp1.jpg',
   'assets/feed/pvp-king-nahledak-clutch.jpg',
   'assets/feed/dokoncil-som-15-skillov-za-3-hodiny.jpg',
   'assets/feed/mrpepka-banner-4.jpg',
   'assets/feed/dostal-som-sa-do-vazenia-na-hardcore-smp.jpg',
   'assets/feed/guulsiq-pfp-1.jpg',
+  'assets/feed/new-thumb-2.jpg',
   'assets/feed/sheltix-nahledak-tutorial-na-davinci.jpg',
   'assets/feed/objavil-som-crazy-editovaci-style-zuby-timeline.jpg',
   'assets/feed/drindo-setup-tour-nahledak.jpg',
   'assets/feed/pandak-pfp.jpg',
   'assets/feed/zabil-som-mafiu-a-stal-som-sa-panom-smp-drwoolf-.jpg',
   'assets/feed/adameantius-huntil-nas-najvacsi-podvodnik-na-har.jpg',
+  'assets/feed/new-thumb-3.jpg',
   'assets/feed/ggfx-minecraft-pack-thumbnail-111.jpg',
   'assets/feed/ajhttv-live.jpg',
   'assets/feed/adameantius-ale-svet-sa-kopiruje-final.jpg',
@@ -28,7 +31,7 @@ var SHEET_SRC = [
   'assets/feed/setup-tour-26.jpg',
   'assets/feed/uz-nie-je-nic-ako-predtym-cely-pribeh.jpg'
 ];
-var SHEET_SHAPE = ["wide", "wide", "square", "wide", "wide", "banner", "wide", "square", "wide", "wide", "wide", "square", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide"];
+var SHEET_SHAPE = ["wide", "wide", "wide", "square", "wide", "wide", "banner", "wide", "square", "wide", "wide", "wide", "wide", "square", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide"];
 
 (function () {
   'use strict';
