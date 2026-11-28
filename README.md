@@ -31,9 +31,9 @@ js/
 assets/
   hero/               240 frames, 1920x1080
   turntable/          121 frames, 960x1440
-  feed/               24 thumbnails, 600px
+  feed/               24 thumbnails
   work/               project card media
-  about.jpg           About background, 1920px wide
+  about.jpg           About background, 2752x1536
 ```
 
 ## The scrubbed sections
@@ -57,24 +57,17 @@ filter when scaling a drawImage call, and every frame here is scaled to fit
 the viewport. It has to be set again after each resize, because resizing the
 backing store resets the context.
 
-## How the sizes were chosen
-
-Two limits shape this, and neither is disk space.
+## Why the frames are the size they are
 
 hero.js keeps every decoded frame in an array. Decoded RGBA, 240 frames at
 1920x1080 is roughly 1.9 GB; at 2560x1440 it would be about 3.3 GB, which is
-enough to crash a phone. Memory, not file size, is what caps frame resolution.
-To go higher you would first need to release frames outside a window around
-the current index.
+enough to crash a phone. That memory cost, not file size, is what caps the
+frame resolution. To go higher you would first need to release frames outside
+a window around the current index.
 
-Everything else is sized to how large it actually renders. The feed thumbnails
-top out at 300px on screen, so 600px covers a retina display and their native
-1920px was several megabytes buying nothing. The About photo sits behind a
-scrim at 42% brightness, so it doesn't need its full 2752px either.
-
-The opening sequence is at -q:v 4 rather than 2 because it is 240 frames, and
-every kilobyte there is multiplied 240 times. The turntable stays at 3: it is flat
-colour, which is where JPEG artifacts show up most.
+Image sizes are matched to how large each thing actually renders. The feed
+thumbnails top out at 300px on screen, so storing them at their native 1920px
+was several megabytes buying nothing.
 
 ## Where the images come from
 
@@ -88,6 +81,7 @@ colour, which is where JPEG artifacts show up most.
   (which also drops the watermark), graded so the background matches the
   site's black instead of the render's dark grey, scaled to 960x1440.
 - Feed thumbnails: from the full-resolution PNG originals.
+- About photo: native 2752x1536.
 - Project card clips: 720x406, the only copies available.
 
 Regenerating either sequence:
@@ -96,7 +90,7 @@ Regenerating either sequence:
 # opening sequence
 ffmpeg -i story.mp4 \
   -vf "select='not(mod(n\,3))',hqdn3d=1.5:1.5:6:6,scale=1920:1080:flags=lanczos,unsharp=5:5:0.55:5:5:0.0" \
-  -fps_mode passthrough -q:v 4 assets/hero/%04d.jpg
+  -fps_mode passthrough -q:v 3 assets/hero/%04d.jpg
 
 # character turntable
 ffmpeg -i render.mp4 \
