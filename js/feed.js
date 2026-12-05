@@ -24,14 +24,13 @@ var SHEET_SRC = [
   'assets/feed/ajhttv-live.jpg',
   'assets/feed/adameantius-ale-svet-sa-kopiruje-final.jpg',
   'assets/feed/fps-challenge-w-bright-nahledak.jpg',
-  'assets/feed/adameantius-minecraft-ale-kopiruje-sa-vsetko-co-.jpg',
   'assets/feed/gulsa-zapol-omylom-stream.jpg',
   'assets/feed/ovjavil-som-crazy-editovaci-styl-1.jpg',
   'assets/feed/s1msity-leto-live.jpg',
   'assets/feed/setup-tour-26.jpg',
   'assets/feed/uz-nie-je-nic-ako-predtym-cely-pribeh.jpg'
 ];
-var SHEET_SHAPE = ["wide", "wide", "wide", "square", "wide", "wide", "banner", "wide", "square", "wide", "wide", "wide", "wide", "square", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide"];
+var SHEET_SHAPE = ["wide", "wide", "wide", "square", "wide", "wide", "banner", "wide", "square", "wide", "wide", "wide", "wide", "square", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide", "wide"];
 
 (function () {
   'use strict';
